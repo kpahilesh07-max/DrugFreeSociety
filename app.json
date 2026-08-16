@@ -1,0 +1,22 @@
+{
+  "expo": {
+    "name": "Drug-Free Life",
+    "slug": "anti-drug-awareness-app",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "backgroundColor": "#0B6E4F"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.example.antidrugawareness"
+    },
+    "android": {
+      "package": "com.example.antidrugawareness",
+      "adaptiveIcon": {
+        "backgroundColor": "#0B6E4F"
+      }
+    }
+  }
+}
